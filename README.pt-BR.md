@@ -1,72 +1,123 @@
-# Mudae Assistant
+<p align="center">
+  <img src="docs/assets/github-banner.svg" alt="Mudae Assistant — coleção, automação, controle" width="100%">
+</p>
 
-Aplicativo desktop para monitorar mensagens do Mudae e executar, de forma
-opcional, fluxos de AutoRoll, Wishlist, Kakera, esferas, Give e Marry.
+<h1 align="center">Mudae Assistant</h1>
 
-**Documentation:** [English (US)](README.md)
+<p align="center">
+  <strong>Sua coleção. Seu ritmo.</strong><br>
+  Um companheiro desktop para sua coleção e automações do Mudae no Windows.
+</p>
 
-## Distribuição
+<p align="center">
+  <a href="https://github.com/yosafirechan/mudae-assistant-releases/releases/latest"><img src="https://img.shields.io/github/v/release/yosafirechan/mudae-assistant-releases?style=flat-square&amp;label=release&amp;color=8B7CF8" alt="Última release publicada"></a>
+  <img src="https://img.shields.io/badge/platform-Windows-66BDF2?style=flat-square" alt="Plataforma: Windows">
+  <img src="https://img.shields.io/badge/languages-PT--BR%20%2F%20EN--US-A5A1B8?style=flat-square" alt="Idiomas: português do Brasil e inglês dos EUA">
+</p>
 
-A versão `1.0.30` é distribuída somente como artefatos standalone assinados do
-Windows. As releases antigas baseadas em código-fonte foram removidas do
-repositório público de distribuição depois de preservadas em um backup local
-privado. Este repositório contém artefatos de distribuição e documentação, não
-o código-fonte do aplicativo.
+<p align="center">
+  <a href="https://github.com/yosafirechan/mudae-assistant-releases/releases/latest/download/MudaeAssistant-Setup.exe"><strong>Baixar para Windows</strong></a>
+  &nbsp; · &nbsp;
+  <a href="#primeiros-passos">Primeiros passos</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/yosafirechan/mudae-assistant-releases/releases">Notas das versões</a>
+</p>
 
-Links de download:
+<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <strong>Português (Brasil)</strong></p>
 
-- [Última release](https://github.com/yagodemaru/mudae-assistant-releases/releases/latest)
-- [Instalador](https://github.com/yagodemaru/mudae-assistant-releases/releases/latest/download/MudaeAssistant-Setup.exe)
+---
 
-Verifique o manifesto Ed25519 e os valores SHA-256 antes de instalar um
-artefato obtido de outra fonte.
+## Uma visão mais clara da sua rotina no Mudae
 
-## Instalação e primeiro uso
+Explore sua coleção com o **Harem Manager**, acompanhe rolls e o status de Kakera e configure as automações que utiliza — em uma interface desktop disponível em **português e inglês**.
 
-Consulte o [guia de instalação e configuração](docs/INSTALLATION.md). Na
-primeira abertura:
+Este é o repositório oficial de **distribuição e documentação**. Os downloads são builds standalone para Windows; o código-fonte do aplicativo é mantido de forma privada.
 
-1. Escolha o idioma da interface ou aceite a detecção do idioma do Windows.
-2. Informe o token necessário apenas para a sessão atual.
-3. Configure IDs dos canais, IDs do Mudae, itens da Wishlist e, se necessário,
-   o destinatário do Give exibido pelo Mudae.
-4. Conecte, confirme o estado e pressione **RUN** deliberadamente.
+### Sua coleção em destaque. Os controles ao alcance.
 
-O token permanece na memória durante a sessão e é limpo do campo após o pedido
-de conexão. Ele não é gravado em `config.json` nem no banco de dados.
-Se uma instalação legada tiver um token em `config.json`, a inicialização o
-migra para o armazenamento DPAPI protegido pelo usuário do Windows antes de
-criar um backup; esse armazenamento não entra em backups de configuração ou
-instalação.
+| Área | O que você pode fazer |
+| :--- | :--- |
+| **Harem Manager** | Navegar por uma coleção visual com pesquisa, filtros, favoritos e ordenação local. Trabalhar com edições locais, rascunhos, exportação e importação offline por mesclagem. |
+| **AutoRoll** | Executar lotes automáticos de rolls. A versão 2.0.6 inclui os rolls extras indicados como `(+N $us)` no `$tu`, espera limitada no agendador e novas tentativas após falhas. |
+| **Kakera** | Configurar cores de reação. Respostas de status `$dk` atualizam Power, custo e limite de keys sem sobrescrever o estado de claim ou rolls. |
+| **Esferas** | Selecionar individualmente cada uma das dez cores de esferas, com controles em PT-BR e EN-US. |
+| **Overview e configurações** | Consultar rolls disponíveis, incluindo `$us`, e valores confirmados de Power. Gerenciar configurações de servidor e canais pela interface desktop. |
 
-## Atualizações
+<sub>Resumo baseado nas releases publicadas [1.0.31](https://github.com/yosafirechan/mudae-assistant-releases/releases/tag/v1.0.31), [1.0.34](https://github.com/yosafirechan/mudae-assistant-releases/releases/tag/v1.0.34), [2.0.0](https://github.com/yosafirechan/mudae-assistant-releases/releases/tag/v2.0.0) e [2.0.6](https://github.com/yosafirechan/mudae-assistant-releases/releases/tag/v2.0.6), considerando as restrições posteriores descritas abaixo.</sub>
 
-O aplicativo consulta o GitHub Releases sem autenticação. Um manifesto assinado
-é verificado pela chave pública incorporada ao atualizador e o SHA-256 do
-artefato é conferido antes da instalação.
+## Primeiros passos
 
-O atualizador aguarda o processo, cria backup local da instalação, preserva os
-dados do usuário, executa uma verificação standalone, faz rollback em caso de
-falha e reinicia o aplicativo. Um EXE ou ZIP escolhido manualmente só é aceito
-ao lado de um manifesto assinado que declare seu SHA-256 e a allowlist do
-pacote. Uma instalação Python/em código-fonte antiga pode exigir uma execução
-manual única do instalador para migrar para standalone; o atualizador ZIP não
-faz essa mudança de formato automaticamente. Consulte o
-[guia de solução de problemas](docs/TROUBLESHOOTING.md).
+### 01 — Baixe
 
-## Privacidade e segurança
+Obtenha o **[MudaeAssistant-Setup.exe na última release](https://github.com/yosafirechan/mudae-assistant-releases/releases/latest/download/MudaeAssistant-Setup.exe)**. A build standalone para Windows inclui o aplicativo empacotado.
 
-- [Política de segurança](SECURITY.pt-BR.md)
-- [Política de privacidade](PRIVACY.pt-BR.md)
-- [Termos de uso](TERMS_OF_USE.pt-BR.md)
+### 02 — Instale ou atualize
 
-Não há promessa de disponibilidade contínua do Discord, Mudae, Windows ou da
-rede. Mensagens desconhecidas ou ambíguas são ignoradas, sem iniciar ações.
+Execute o instalador para uma instalação nova ou para atualizar uma existente. Os dados pessoais ficam fora do pacote distribuído; o fluxo de atualização publicado preserva os dados do usuário.
 
-## Preparação de releases
+### 03 — Explore no seu ritmo
 
-O código-fonte é mantido de forma privada. `publicar_github_release.py` exige
-uma build local do PyInstaller, uma chave Ed25519 e um comando explícito do
-GitHub CLI. Os testes não publicam releases automaticamente.
+Comece pela sua coleção e pelas configurações relevantes para o seu servidor. Consulte as notas da versão instalada, incluindo restrições de automação e limitações conhecidas.
 
-Consulte o [CHANGELOG](CHANGELOG.md) para alterações verificadas e limitações.
+> **Atualizando da 2.0.2 ou 2.0.3?** Essas instalações ainda usam o helper antigo e podem exigir o fechamento manual do aplicativo ou a execução do instalador mais recente. Instalações na 2.0.4 ou superior usam o fluxo corrigido. [Leia a orientação publicada →](https://github.com/yosafirechan/mudae-assistant-releases/releases/tag/v2.0.6)
+
+## Em destaque · 2.0.6
+
+**Contagem mais completa de rolls, controle individual de esferas e correções nas imagens do Harem.**
+
+- AutoRoll e Overview consideram rolls extras de `$us`; `$mk` continua informativo.
+- As dez cores de esferas podem ser selecionadas individualmente.
+- Imagens do Harem de origens aprovadas carregam diretamente no WebView2, com correções preventivas de scroll e cache.
+- Configurações, inicialização, encerramento e comunicação entre interface e runtime receberam correções de estabilidade.
+
+[Leia as notas completas da versão 2.0.6 →](https://github.com/yosafirechan/mudae-assistant-releases/releases/tag/v2.0.6)
+
+## Os detalhes, quando precisar
+
+<details>
+<summary><strong>Disponibilidade e limitações conhecidas</strong></summary>
+
+- A versão 2.0.6 **não** incluiu aceite operacional com Discord/RUN reais. A validação local publicada não garante o comportamento com os serviços reais.
+- O relato de Kakera light com menos de dez keys não foi reproduzido como defeito independente. O flicker de scroll do Harem relatado em outra máquina também não foi reproduzido localmente.
+- A versão 1.0.34 restaurou a sincronização de leitura do Harem, mas manteve **Aplicar ordem**, **Verificar ordem remotamente** e a importação destrutiva **replace** bloqueados até validação específica. As notas publicadas posteriormente não anunciam a remoção desses bloqueios. Edição local, rascunhos, exportação e importação offline **merge** continuam documentados.
+- A disponibilidade das automações depende da identidade autenticada e da política do servidor; servidores restritos podem permitir o Harem Manager sem as automações comuns.
+- O **Give** assistido foi removido na [1.0.33](https://github.com/yosafirechan/mudae-assistant-releases/releases/tag/v1.0.33).
+
+Consulte as [releases publicadas](https://github.com/yosafirechan/mudae-assistant-releases/releases) para conhecer o comportamento e as limitações de cada versão.
+
+</details>
+
+<details>
+<summary><strong>Atualizações e verificação dos arquivos</strong></summary>
+
+As atualizações usam **manifesto assinado com Ed25519**, **hashes SHA-256** e uma lista de arquivos permitidos no pacote. As notas publicadas descrevem rollback e preservação dos dados do usuário. Os artefatos distribuídos excluem código-fonte, configurações pessoais, bancos de dados, credenciais e logs.
+
+O manifesto assinado autentica os artefatos de atualização; ele **não é uma assinatura Authenticode do instalador**. As notas publicadas informam que a assinatura Authenticode não está disponível.
+
+Instalações antigas que confiam apenas na chave Ed25519 anterior precisam de uma transição manual, seguindo o instalador e as orientações de verificação das [notas da versão 2.0.0](https://github.com/yosafirechan/mudae-assistant-releases/releases/tag/v2.0.0).
+
+</details>
+
+<details>
+<summary><strong>Privacidade, segurança e termos</strong></summary>
+
+Leia a [Política de Privacidade](PRIVACY.pt-BR.md), a [Política de Segurança](SECURITY.pt-BR.md) e os [Termos de Uso](TERMS_OF_USE.pt-BR.md) antes de utilizar o aplicativo. Mantenha credenciais e dados pessoais fora de issues públicas.
+
+</details>
+
+## Documentação e suporte
+
+| Procurando… | Acesse |
+| :--- | :--- |
+| **Downloads e instruções atuais** | [Última release publicada](https://github.com/yosafirechan/mudae-assistant-releases/releases/latest) |
+| **O que mudou** | [Histórico de versões](https://github.com/yosafirechan/mudae-assistant-releases/releases) |
+| **Como relatar um problema** | [GitHub Issues](https://github.com/yosafirechan/mudae-assistant-releases/issues) — informe a versão e os passos para reproduzir |
+| **Políticas** | [Privacidade](PRIVACY.pt-BR.md) · [Segurança](SECURITY.pt-BR.md) · [Termos de Uso](TERMS_OF_USE.pt-BR.md) |
+
+---
+
+<p align="center">
+  <strong>Mudae Assistant</strong><br>
+  <sub>Coleção · Automação · Controle</sub><br><br>
+  <a href="README.md">Read in English</a>
+</p>
