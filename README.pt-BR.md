@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/github-banner.pt-BR.svg" alt="Mudae Assistant — coleção, automação, controle" width="100%">
+  <img src="docs/assets/github-banner.pt-BR.png" alt="Mudae Assistant — coleção, automação, controle" width="100%">
 </p>
 
 <h1 align="center">Mudae Assistant</h1>
@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yosafirechan/mudae-assistant-releases/releases/latest"><img src="https://img.shields.io/github/v/release/yosafirechan/mudae-assistant-releases?style=flat-square&amp;label=release&amp;color=8B7CF8" alt="Última release publicada"></a>
-  <img src="https://img.shields.io/badge/platform-Windows-66BDF2?style=flat-square" alt="Plataforma: Windows">
-  <img src="https://img.shields.io/badge/languages-PT--BR%20%2F%20EN--US-A5A1B8?style=flat-square" alt="Idiomas: português do Brasil e inglês dos EUA">
+  <a href="https://github.com/yosafirechan/mudae-assistant-releases/releases/latest"><img src="https://img.shields.io/github/v/release/yosafirechan/mudae-assistant-releases?style=flat-square&amp;label=release&amp;color=D98298" alt="Última release publicada"></a>
+  <img src="https://img.shields.io/badge/platform-Windows-724250?style=flat-square" alt="Plataforma: Windows">
+  <img src="https://img.shields.io/badge/languages-PT--BR%20%2F%20EN--US-A59AA5?style=flat-square" alt="Idiomas: português do Brasil e inglês dos EUA">
 </p>
 
 <p align="center">
