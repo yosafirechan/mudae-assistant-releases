@@ -21,7 +21,6 @@
     <path d="M-188 0H188M0-166V166" stroke="#B8A7FF" stroke-opacity=".08"/>
     <rect x="-88" y="-88" width="176" height="176" rx="28" transform="rotate(-12)" fill="#8B7CF8" fill-opacity=".04" stroke="#B8A7FF" stroke-opacity=".3"/>
     <rect x="-78" y="-78" width="156" height="156" rx="26" transform="rotate(12)" fill="#171626" stroke="#B8A7FF" stroke-opacity=".48"/>
-    <path d="M-51 42V-41L0 12L51-41V42" stroke="url(#accent)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1110 -214) translate(1110 214)"/>
     <circle cx="119" cy="-96" r="7" fill="#A99AFF"/>
     <circle cx="-133" cy="76" r="4" fill="#66BDF2"/>
     <path d="M144 74V94M134 84H154" stroke="#66BDF2" stroke-width="2"/>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/github-banner.svg" alt="Mudae Assistant — coleção, automação, controle" width="100%">
+  <img src="docs/assets/github-banner.pt-BR.svg" alt="Mudae Assistant — coleção, automação, controle" width="100%">
 </p>
 
 <h1 align="center">Mudae Assistant</h1>
